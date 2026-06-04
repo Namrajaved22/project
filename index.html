@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Semantic Layout</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            padding:10px;
+            font-family:Arial, sans-serif;
+        }
+
+        header,
+        nav,
+        aside,
+        main,
+        footer{
+            background:#e5e8eb;
+            border:1px solid #ccc;
+            text-align:center;
+        }
+
+        header{
+            height:80px;
+            line-height:80px;
+            margin-bottom:10px;
+        }
+
+        nav{
+            height:60px;
+            line-height:60px;
+            margin-bottom:10px;
+        }
+
+        section{
+            display:flex;
+            gap:10px;
+            margin-bottom:10px;
+        }
+
+        aside{
+            flex:1;
+            height:360px;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+
+        main{
+            flex:3;
+            height:360px;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+
+        footer{
+            height:60px;
+            line-height:60px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        Header
+    </header>
+
+    <nav>
+        Navigation Menu
+    </nav>
+
+    <section>
+        <aside>
+            Content
+        </aside>
+
+        <main>
+            Main Content
+        </main>
+
+        <aside>
+            Content
+        </aside>
+    </section>
+
+    <footer>
+        Footer
+    </footer>
+
+</body>
+</html>
